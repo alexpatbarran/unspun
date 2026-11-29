@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-11-29T17:55:00+11:00",
+  "updatedAt": "2026-11-30T06:49:46+11:00",
   "articles": [
+    {
+      "id": "2026-11-30-eisenkot-netanyahu-talks-end",
+      "batch": "2026-11-30",
+      "rank": 1,
+      "category": "World",
+      "title": "Eisenkot–Netanyahu unity talks end without deal as Eisenkot turns to Bennett",
+      "summary": "A two-hour meeting in Tel Aviv on Sunday between Prime Minister Benjamin Netanyahu and Yashar leader Gadi Eisenkot ended without agreement on a unity government, with no further meetings planned, according to Israel's Channel 12. A joint statement called the talks businesslike and said both sides sought to bridge substantial gaps.\n\nChannel 12 reported Eisenkot told Netanyahu he remained committed to his opposition partners and that Likud could join after a government was formed. Eisenkot then met B'Yachad leader Naftali Bennett; his party said negotiations continue but no breakthrough had been reached. Eisenkot has until 6 December to form a government.",
+      "keyFacts": [
+        "Eisenkot's bloc holds 48 of 120 seats; Likud and allies won 53 on 27 October",
+        "Eisenkot's deadline is 6 December, with a possible 14-day extension",
+        "Military draft exemptions for ultra-Orthodox students remain the main sticking point with UTJ, according to the Times of Israel"
+      ],
+      "sources": [
+        {
+          "name": "ABC News (Reuters)",
+          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israeli-unity-government-talks-between-eisenkot-and-netanyahu-appear-to-collapse/"
+        }
+      ],
+      "publishedAt": "2026-11-30T01:42:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00"
+    },
+    {
+      "id": "2026-11-30-israel-death-penalty-first-case",
+      "batch": "2026-11-30",
+      "rank": 2,
+      "category": "World",
+      "title": "Israel to seek death penalty for Palestinian in first case under amended law",
+      "summary": "Israeli military prosecutors will seek the death penalty for Qadri Samara, a Palestinian accused of killing Israeli man Netanel Shukrun near the Neve Tzuf settlement in the occupied West Bank in September, Reuters reported on Sunday. It is the first case under an amended law making death the mandatory sentence for acts of terrorism unless special circumstances apply.\n\nDefence Minister Israel Katz said the policy was now being put into practice, and National Security Minister Itamar Ben-Gvir called it a historic day. Rights groups have described the law as discriminatory. Reuters said it could not reach Samara or his lawyers for comment.",
+      "keyFacts": [
+        "The Knesset passed the law in March; a May military order applied it in West Bank military courts",
+        "Israel abolished the death penalty for murder in civilian courts in 1954, according to Reuters",
+        "Samara was wounded in an exchange of fire and arrested near Ramallah, Reuters reported"
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/israel-seek-death-penalty-palestinian-175909456.html"
+        },
+        {
+          "name": "Reuters (via KFGO)",
+          "url": "https://kfgo.com/2026/11/29/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-amended-law/"
+        }
+      ],
+      "publishedAt": "2026-11-30T05:08:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00"
+    },
+    {
+      "id": "2026-11-30-bangladesh-hasina-clashes",
+      "batch": "2026-11-30",
+      "rank": 3,
+      "category": "World",
+      "title": "Two killed in Bangladesh clashes over ex-PM Sheikh Hasina's planned return",
+      "summary": "Two people were killed and dozens injured on Sunday in clashes in Shariatpur district between supporters of the governing Bangladesh Nationalist Party and backers of former prime minister Sheikh Hasina, AP reported. Police said at least a dozen motorbikes were set alight, and a police officer told AFP that Molotov cocktails were exchanged.\n\nHasina, who has lived in India since August 2024 and was sentenced to death in absentia, told AP she would return on 16 December at any cost. The government says she has been convicted and is seeking her extradition from India, which has not responded. Her banned Awami League called a two-day lockdown.",
+      "keyFacts": [
+        "Local newspaper Prothom Alo reported both men killed were Hasina supporters, AP said",
+        "Thousands of Hasina supporters rallied at her ancestral home in Gopalganj",
+        "Rights group Bangladesh Watch says at least 3,520 Awami League members have been arrested since 1 November"
+      ],
+      "sources": [
+        {
+          "name": "AP (via ABC News US)",
+          "url": "https://abcnews.com/International/wireStory/2-dead-scores-hurt-bangladesh-after-premier-sheikh-138512190"
+        },
+        {
+          "name": "Al Jazeera/AFP (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/two-killed-bangladesh-violence-amid-121659591.html"
+        }
+      ],
+      "publishedAt": "2026-11-29T23:15:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00"
+    },
+    {
+      "id": "2026-11-30-vic-opposition-uncertain",
+      "batch": "2026-11-30",
+      "rank": 4,
+      "category": "Politics",
+      "title": "Unclear whether Labor or Greens will form Victoria's opposition as count continues",
+      "summary": "It remains unclear whether Labor will hold enough seats to form the official opposition in Victoria after the Coalition's election win, the ABC reported on Sunday. Electoral Commissioner Sven Bluemmel described the count as unusually complex and said a second two-candidate-preferred count may be needed in some seats.\n\nThe Greens at least doubled their lower-house representation, and leader Ellen Sandell said the party could potentially become the opposition. Premier-elect Jess Wilson, the first woman to lead the state, began work on Sunday. Projections had One Nation winning up to three lower-house seats and about eight upper-house seats.",
+      "keyFacts": [
+        "Outgoing premier Ben Carroll lost his seat of Niddrie; Gabrielle Williams held Dandenong",
+        "One Nation's statewide primary vote exceeded 20 per cent",
+        "Official results are not expected until early December"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"
+        }
+      ],
+      "publishedAt": "2026-11-29T18:37:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00"
+    },
+    {
+      "id": "2026-11-30-idf-zamir-settler-violence",
+      "batch": "2026-11-30",
+      "rank": 5,
+      "category": "World",
+      "title": "IDF chief orders soldiers involved in settler violence to be dismissed",
+      "summary": "Israeli military chief Lieutenant General Eyal Zamir has ordered that soldiers found to have taken part in settler violence be dismissed, and that those suspended have their weapons confiscated pending inquiry, the Times of Israel reported on Sunday. Zamir said organised settler violence showed signs of a breakdown in state governance.\n\nThe remarks were made on Friday during an assessment of an incident in the West Bank village of Jalud. At least three soldiers were detained over the weekend, including two off-duty soldiers arrested over an attack in at-Tuwani. Security data cited by the outlet shows about 1,200 settler attacks recorded so far in 2026.",
+      "keyFacts": [
+        "Settler 'nationalistic crime' in 2026 is up 42% on all of 2025, according to security data",
+        "Seven Palestinians killed and 260 wounded in such attacks this year, the data shows",
+        "A court extended the remand of nine of 13 suspects in an attack on electrical workers in al-Mughayyir"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/idf-chief-settler-attacks-a-breakdown-in-state-governance-soldiers-involved-to-be-discharged/"
+        }
+      ],
+      "publishedAt": "2026-11-30T06:22:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00"
+    },
     {
       "id": "2026-11-29-spain-votes-snap-election",
       "batch": "2026-11-29-pm",
@@ -4537,31 +4662,6 @@
       "createdAt": "2026-11-24T06:55:00+11:00"
     },
     {
-      "id": "2026-11-24-thailand-rare-earth-chemicals",
-      "batch": "2026-11-24",
-      "rank": 8,
-      "category": "Environment",
-      "title": "Thailand plans to stop exports of chemicals used in Myanmar rare earth mining",
-      "summary": "Thailand plans to stop exporting chemicals used in rare earth mining to Myanmar, citing pollution of rivers that flow into northern Thailand, Reuters reported. Deputy Prime Minister Yodchanan Wongsawat announced the plan on Saturday, saying it would cover rare earth production bound for Myanmar and other relevant countries, without giving further detail.\n\nThe government said on Sunday it also plans to declare the Thai side of the Kok River a pollution control zone. Unregulated rare earth mining in Myanmar has been linked to river contamination in northern Thailand. Thailand, China and Myanmar are due to hold talks from 24 to 26 November, according to the Thai government.",
-      "keyFacts": [
-        "Plan announced by Deputy PM Yodchanan Wongsawat",
-        "Kok River to become a pollution control zone",
-        "Thai, Chinese and Myanmar talks set for 24–26 November"
-      ],
-      "sources": [
-        {
-          "name": "Reuters (via Yahoo News)",
-          "url": "https://www.yahoo.com/news/articles/thailand-plans-block-exports-chemicals-134123596.html"
-        },
-        {
-          "name": "Reuters (via The Star)",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/22/thailand-plans-to-block-exports-of-chemicals-used-in-myanmar-rare-earth-mining"
-        }
-      ],
-      "publishedAt": "2026-11-23T00:41:00+11:00",
-      "createdAt": "2026-11-24T06:55:00+11:00"
-    },
-    {
       "id": "2026-11-24-canada-wrongful-conviction-commission",
       "batch": "2026-11-24",
       "rank": 9,
@@ -5150,319 +5250,53 @@
       ],
       "publishedAt": "2026-11-23T10:30:00+11:00",
       "createdAt": "2026-11-23T18:10:00+11:00"
-    },
-    {
-      "id": "2026-11-23-digital-duty-of-care-exemption",
-      "batch": "2026-11-23-pm",
-      "rank": 21,
-      "category": "Politics",
-      "title": "Low-risk small business websites to be exempt from digital duty of care laws",
-      "summary": "Communications Minister Anika Wells confirmed that low-risk small business websites would be exempt from the government's proposed digital duty of care laws, the ABC reported on Monday. Business groups had said firms were unsure whether the laws, which carry penalties above $100 million, applied to them.\n\nGreens senator Sarah Hanson-Young said she was optimistic about reaching a deal on the bill this week. The Greens want an amendment allowing individuals to sue technology companies, according to the ABC. Wells noted a parliamentary inquiry had backed considering such a right of action. It is the final sitting week of the year.",
-      "keyFacts": [
-        "Low-risk small business sites to be exempt",
-        "Penalties under the laws exceed $100 million",
-        "Greens seek a right for individuals to sue"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/federal-politics-live-blog-parliament-nov-23/107415266"
-        }
-      ],
-      "publishedAt": "2026-11-23T06:45:00+11:00",
-      "createdAt": "2026-11-23T18:10:00+11:00"
-    },
-    {
-      "id": "2026-11-23-cop31-ends-without-deal",
-      "batch": "2026-11-23",
-      "rank": 1,
-      "category": "Environment",
-      "title": "COP31 climate talks in Antalya end without an agreement",
-      "summary": "The COP31 climate summit in Antalya ended on Sunday without a final agreement, after a draft that did not mention fossil fuels was rejected about 44 hours after the scheduled close, the ABC reported. CBS News said European countries opposed the text, arguing it placated fuel exporters, while the ABC reported Russia and Saudi Arabia supported leaving fossil fuels out.\n\nAustralia's Climate Minister Chris Bowen, who co-led the talks with Türkiye, called the result \"very disappointing\". Ireland's climate minister said the talks had been taken over by some oil states. The ABC said the last UN climate talks to fail to reach a consensus deal were in Copenhagen in 2009.",
-      "keyFacts": [
-        "Draft rejected about 44 hours after the summit's scheduled close",
-        "EU states refused a text that left out fossil fuels",
-        "Bowen called the outcome 'very disappointing'"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/cop31-talks-break-down-in-longest-ever-un-climate-debate/107414772"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/un-cop31-climate-conference-ends-no-agreement-fossil-fuel-debate-standstill/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime"
-        }
-      ],
-      "publishedAt": "2026-11-23T00:43:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-parliament-final-sitting-week",
-      "batch": "2026-11-23",
-      "rank": 2,
-      "category": "Politics",
-      "title": "Government has four sitting days left to pass key bills before parliament's summer break",
-      "summary": "Federal parliament returns on Monday for its last sitting week of 2026, with the government seeking to pass bills including a digital duty of care for online platforms and gas export reservation rules, AAP reported. The Greens want platforms fined 10 per cent of global revenue for breaches, while the Coalition says it will oppose the bill, calling it censorship.\n\nAAP said Labor needs the opposition's support for the gas rules, which would let companies set aside up to 20 per cent of exports for local use. A Newspoll published in The Australian on Monday had Opposition Leader Angus Taylor ahead of Anthony Albanese as preferred prime minister for the first time, according to AAP.",
-      "keyFacts": [
-        "Four sitting days remain before the summer break",
-        "Gas rules would reserve up to 20% of exports for local use",
-        "Newspoll has Taylor ahead as preferred PM for the first time"
-      ],
-      "sources": [
-        {
-          "name": "AAP",
-          "url": "https://aapnews.aap.com.au/news/crunch-time-for-key-laws-as-sun-sets-on-political-year"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:00:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-zelenskyy-patriot-dymer-strike",
-      "batch": "2026-11-23",
-      "rank": 3,
-      "category": "World",
-      "title": "Zelenskyy asks US to approve Patriot missile deliveries after strike on building near Kyiv",
-      "summary": "Ukrainian President Volodymyr Zelenskyy on Sunday urged Washington to approve delivery of Patriot interceptor missiles, saying partners had already paid for them through a NATO-coordinated program, Al Jazeera reported. He said Russia fired about 2,700 attack drones, 1,460 guided bombs and 165 missiles at Ukraine over the past week.\n\nA Russian strike early on Sunday partly collapsed a five-storey apartment building in Dymer, north of Kyiv. Rescuers recovered two bodies while searching for 11 missing people, according to Interfax citing Radio Liberty. Russia's defence ministry said it struck a cargo ship near Odesa and energy sites in Zaporizhzhia; those claims were not independently verified.",
-      "keyFacts": [
-        "Zelenskyy says the missiles are paid for but await US approval",
-        "Two bodies recovered and 11 missing after Dymer strike",
-        "Russia says it hit a cargo ship near Odesa; not verified"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/zelenskyy-urges-us-to-release-patriot-missiles"
-        }
-      ],
-      "publishedAt": "2026-11-23T01:48:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-tankers-gulf-of-oman-mines",
-      "batch": "2026-11-23",
-      "rank": 4,
-      "category": "World",
-      "title": "UKMTO reports tanker incident in Gulf of Oman; Iran says two tankers hit mines",
-      "summary": "The UK Maritime Trade Operations centre said on Sunday it had received a report of an incident involving a tanker and military forces in the Gulf of Oman and that investigations were under way, ABC News (US) reported. Separately, Iran's Revolutionary Guards navy said, via state media, that two tankers on unauthorised routes struck sea mines north of Ghanem Island and stopped.\n\nIt was not confirmed whether the two reports referred to the same event. The incidents follow attacks on two tankers in the Strait of Hormuz on Saturday reported by UKMTO, according to CBS News. No casualties had been reported in the Sunday incidents.",
-      "keyFacts": [
-        "UKMTO says it is investigating a tanker incident",
-        "IRGC says two tankers hit mines north of Ghanem Island",
-        "Unclear whether the reports describe the same event"
-      ],
-      "sources": [
-        {
-          "name": "ABC News (US)",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
-        }
-      ],
-      "publishedAt": "2026-11-23T04:49:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-benghazi-russian-vessel-drone",
-      "batch": "2026-11-23",
-      "rank": 5,
-      "category": "World",
-      "title": "Russian vessel hit by suspected sea drone at Benghazi naval base, eastern Libya says",
-      "summary": "A suspected sea drone hit a Russian vessel at a naval base in Benghazi on Sunday, causing an explosion and a brief fire, according to Libya's eastern-based government, Al Jazeera reported. Reuters reported an unspecified number of people were injured.\n\nThe eastern administration said the ship had docked to refuel and take on supplies under a cooperation agreement with Russia, and that it had opened a joint investigation with Moscow into who was responsible. It said the fire was under control, called the attack a breach of Libya's sovereignty, and said Libya was not a party to the war between Russia and Ukraine. No group had claimed responsibility.",
-      "keyFacts": [
-        "Explosion and brief fire on Russian vessel at Benghazi base",
-        "Eastern Libyan government and Russia open joint investigation",
-        "No claim of responsibility reported"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya"
-        }
-      ],
-      "publishedAt": "2026-11-23T04:12:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-khartoum-drones-un-building",
-      "batch": "2026-11-23",
-      "rank": 6,
-      "category": "World",
-      "title": "Drone attacks near Khartoum kill four and damage UN building, officials say",
-      "summary": "Drone attacks blamed on Sudan's Rapid Support Forces killed four people in and around Khartoum early on Sunday and damaged a United Nations building, according to local reports and UN officials cited by Al Jazeera. A drone that hit a home in northern Omdurman killed three people and wounded nine, and a child was killed south of the capital.\n\nUN humanitarian coordinator Denise Brown said a UN building was damaged while staff were inside, and the UN's humanitarian office called the danger to staff unacceptable. A Sudanese army source told AFP the drones were launched from Ethiopia; that claim was not independently verified, and Ethiopia has denied similar accusations before.",
-      "keyFacts": [
-        "Four killed in drone attacks in and around Khartoum",
-        "UN building damaged with staff inside, UN says",
-        "Army source alleges drones came from Ethiopia; unverified"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum"
-        }
-      ],
-      "publishedAt": "2026-11-23T02:03:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-west-bank-settler-attacks",
-      "batch": "2026-11-23",
-      "rank": 7,
-      "category": "World",
-      "title": "Settlers burn cars in several West Bank villages; Eisenkot and Ben-Gvir dispute blame",
-      "summary": "Israeli settlers attacked several Palestinian villages in the central occupied West Bank early on Sunday, burning 12 vehicles and spray-painting slogans in Ramallah and el-Bireh areas, the Palestinian news agency Wafa reported, according to Al Jazeera. Incidents were reported in Kafr Malik, Deir Abu Mash'al and Deir al-Sudan.\n\nGadi Eisenkot, who has been asked to form Israel's next government, described the attacks as Jewish terrorism and blamed ministers Itamar Ben-Gvir and Bezalel Smotrich. Ben-Gvir rejected that and said Eisenkot was jumping to conclusions. The Israeli military said police and forensic investigators were being sent to collect evidence.",
-      "keyFacts": [
-        "Wafa reports 12 vehicles burned in Ramallah and el-Bireh areas",
-        "Eisenkot blamed far-right ministers; Ben-Gvir rejected it",
-        "Israeli military says investigators sent to the sites"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank"
-        }
-      ],
-      "publishedAt": "2026-11-22T23:19:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-sanaa-fuel-station-strike",
-      "batch": "2026-11-23",
-      "rank": 8,
-      "category": "World",
-      "title": "Houthis say Sanaa fuel station strike wounded six; Saudis say they intercepted a drone",
-      "summary": "Houthi-run media said an air attack on a state oil company fuel station in Sanaa on Sunday wounded six employees, and a health ministry spokesperson said Saudi aircraft carried it out, Al Jazeera reported. The Saudi-led coalition did not comment on that claim.\n\nCoalition spokesman Turki al-Maliki said Saudi air defences destroyed a Houthi drone launched towards Riyadh, and hours earlier said a ballistic missile aimed at the western Red Sea coast region was intercepted. He reported no casualties. Saudi authorities say Houthi attacks have killed 26 people in the kingdom since September.",
-      "keyFacts": [
-        "Houthi media say six wounded at a Sanaa fuel station",
-        "Coalition says it intercepted a drone and a ballistic missile",
-        "Saudi authorities say Houthi attacks have killed 26 since September"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/houthis-report-attack-on-sanaa-as-saudi-arabia-intercepts-drone"
-        }
-      ],
-      "publishedAt": "2026-11-23T00:16:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-wong-ai-foreign-policy-speech",
-      "batch": "2026-11-23",
-      "rank": 9,
-      "category": "Politics",
-      "title": "Wong to frame AI as a national security challenge in major foreign policy speech",
-      "summary": "Foreign Minister Penny Wong will deliver a foreign policy statement to parliament on Tuesday that treats artificial intelligence as a national security challenge, the ABC reported. The ABC said the speech, titled \"Securing Australia's future in a changing world\", effectively stands in for a foreign policy white paper, the last of which was released in 2017.\n\nWong will say AI makes foreign interference faster, cheaper and harder to detect, citing reported Iranian and Russian influence operations. She will also say Australia is strengthening cyber resilience and legislating mandatory AI safety standards. Home Affairs Minister Tony Burke has said data centre ownership structures are a national security concern.",
-      "keyFacts": [
-        "Speech to parliament scheduled for Tuesday",
-        "ABC says it effectively replaces a foreign policy white paper",
-        "Wong to cite AI-enabled foreign interference"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/federal-politics-penny-wong-foreign-policy-ai-threat/107414236"
-        }
-      ],
-      "publishedAt": "2026-11-22T20:36:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-lowy-asia-power-index",
-      "batch": "2026-11-23",
-      "rank": 10,
-      "category": "World",
-      "title": "Lowy index finds US lead over China in Asia at its narrowest; Australia drops to sixth",
-      "summary": "The Lowy Institute's 2026 Asia Power Index found the gap between the United States and China at its narrowest, with the authors attributing a record fall in US diplomatic influence partly to the war with Iran, the ABC reported. China ranked ahead of the US on economic relationships and diplomatic influence.\n\nThe index's authors wrote that the change owed more to US missteps than to gains by Beijing, while researcher Jack Sato said the US still holds a clear overall lead. Australia slipped one place to sixth, behind Russia. India rose to third, and Indonesia recorded the region's steepest fall in diplomatic influence, according to the report.",
-      "keyFacts": [
-        "US-China gap narrowest on record, Lowy says",
-        "China ahead on economic ties and diplomatic influence",
-        "Australia falls one place to sixth"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/us-loses-influence-in-asia-as-china-gains-in-lowy-power-index/107411514"
-        }
-      ],
-      "publishedAt": "2026-11-22T22:32:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-gas-reservation-senate-hearing",
-      "batch": "2026-11-23",
-      "rank": 12,
-      "category": "Economy",
-      "title": "Gas exporters split at Senate hearing on plan to reserve gas for local use",
-      "summary": "Gas exporters gave differing accounts of their domestic supply records at a Senate committee hearing on the government's gas reservation bill, the ABC reported. Under the plan, exporters must supply up to 20 per cent of annual production locally, targeting 110 per cent of forecast demand.\n\nAPLNG said it had supplied more than 1,900 petajoules to the domestic market, and Santos said it supplied the equivalent of 26 per cent of its export volumes to the east coast. Shell said must-sell provisions were unnecessary. The Grattan Institute said the 110 per cent target was too high. Senator David Pocock said the bill had loopholes; Santos rejected his argument.",
-      "keyFacts": [
-        "Bill would require up to 20% of production for local supply",
-        "Exporters disputed each other's domestic supply records",
-        "Pocock says bill has loopholes; Santos disagrees"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/gas-reservation-policy-looms-amid-feud-in-the-gas-lobby/105923994"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:00:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-timor-greater-sunrise-interest",
-      "batch": "2026-11-23",
-      "rank": 13,
-      "category": "Business",
-      "title": "Timor-Leste says Chinese and Russian firms interested in Greater Sunrise gas project",
-      "summary": "Timor-Leste's government says Russian and Chinese companies have shown interest in developing the Greater Sunrise gas field, about 500 kilometres north of Darwin, the ABC reported. Woodside sold its 33.4 per cent stake back to Timor-Leste last month, giving the government full control.\n\nPetroleum Minister Francisco da Costa Monteiro said the field could be developed soon, and the government plans to fund it with 30 per cent equity and 70 per cent project finance. Energy analyst Saul Kavonic told the ABC the field was not commercially viable and a Russian role was unlikely. Past estimates put development costs between $US14.1 billion and $US20.5 billion.",
-      "keyFacts": [
-        "Field lies about 500km north of Darwin",
-        "Woodside sold its 33.4% stake to Timor-Leste last month",
-        "Analyst says the project is not commercially viable"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/greater-sunrise-timor-leste-russia-china-oil-gas/107383394"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:47:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-23-indonesia-factory-fire",
-      "batch": "2026-11-23",
-      "rank": 14,
-      "category": "World",
-      "title": "Three dead and 36 missing after fire at Indonesian sweets factory",
-      "summary": "A fire at the PT Fonusa Agung Mulia confectionery factory in Banten province, near Jakarta, killed at least three workers and left 36 unaccounted for, officials said on Sunday, according to the ABC and Al Jazeera. The fire started on Saturday afternoon at the plant, which makes Milkita products.\n\nIndonesia's search and rescue agency said 15 people had been rescued, four of whom were taken to hospital. A rescue official told AP the fire was still burning in several places more than 12 hours after it began. Survivors told local media it started near a cooling unit on the third floor, and authorities said the cause was under investigation.",
-      "keyFacts": [
-        "At least three killed and 36 missing, officials say",
-        "15 people rescued, four taken to hospital",
-        "Cause under investigation"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/bodies-recovered-after-indonesian-factory-fire/107414720"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/indonesia-factory-fire-kills-three-36-missing"
-        }
-      ],
-      "publishedAt": "2026-11-22T20:23:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
     }
   ],
   "leftOut": [
+    {
+      "id": "2026-11-30-lo-spain-rtve-survey",
+      "batch": "2026-11-30",
+      "rank": 1,
+      "category": "World",
+      "title": "RTVE survey projects PP and Vox near majority as Spain counts votes",
+      "summary": "A Sigma Dos survey for public broadcaster RTVE, released as polls closed on the Spanish mainland on Sunday, projected 131 to 136 seats for the People's Party and 44 to 48 for Vox, Reuters reported. That would give the two parties between 175 and 184 seats, around the 176 needed for a majority.\n\nThe survey projected 119 to 124 seats for Prime Minister Pedro Sánchez's Socialists. It was based on interviews conducted from 13 to 28 November, not on counted votes. Official results were due to begin after polls closed in the Canary Islands at 2000 GMT.",
+      "keyFacts": [
+        "The survey drew on 19,500 interviews, according to Reuters",
+        "A majority in the 350-seat Congress requires 176 seats",
+        "No official count had been released when the survey was published"
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/spains-appears-course-majority-election-190841397.html"
+        }
+      ],
+      "publishedAt": "2026-11-30T06:08:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00",
+      "reason": "Not yet confirmed"
+    },
+    {
+      "id": "2026-11-30-lo-karvelas-labor-warning",
+      "batch": "2026-11-30",
+      "rank": 2,
+      "category": "Politics",
+      "title": "Analysis says Victorian Labor's loss is a warning for federal government",
+      "summary": "An ABC analysis by Patricia Karvelas argues the Coalition's landslide in Victoria carries lessons for the federal Labor government, noting that 27 federal Labor MPs represent Victorian seats. The piece says the Greens added at least three inner-city seats.\n\nPrime Minister Anthony Albanese congratulated premier-elect Jess Wilson and said his thoughts were with Ben Carroll and the Victorian Labor team. Wilson told supporters voters had lent the Coalition their vote and that it did not own it.",
+      "keyFacts": [
+        "27 federal Labor MPs hold Victorian seats",
+        "Albanese congratulated Jess Wilson on her win",
+        "The piece is analysis, not a news report"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/labor-loss-victoria-election/107439898"
+        }
+      ],
+      "publishedAt": "2026-11-30T05:00:00+11:00",
+      "createdAt": "2026-11-30T06:49:46+11:00",
+      "reason": "Commentary"
+    },
     {
       "id": "2026-11-29-lo-qld-road-deaths",
       "batch": "2026-11-29-pm",
@@ -7390,28 +7224,6 @@
       "reason": "Not yet confirmed"
     },
     {
-      "id": "2026-11-24-lo-canada-2030-target",
-      "batch": "2026-11-24",
-      "rank": 4,
-      "category": "Environment",
-      "title": "Canadian Press report examines Canada's likely miss of its 2030 emissions target",
-      "summary": "A Canadian Press explanatory report said Canada was not on track to meet its 2030 Paris Agreement target of cutting emissions by 40 to 45 per cent from 2005 levels, and that the government had not said so directly. It said the government's own projection from a year earlier showed a best-case cut of 28 per cent.\n\nEnvironment Minister Julie Dabrusin said Canada remained committed to the Paris Agreement but did not say whether that included the 2030 target. Her office said Canada would report to the UN on the target next month. Environmental groups and a Conservative MP questioned the government's approach, the report said.",
-      "keyFacts": [
-        "Government projection showed a 28% cut by 2030",
-        "Target is a 40–45% cut from 2005 levels",
-        "Canada due to report to the UN next month"
-      ],
-      "sources": [
-        {
-          "name": "The Canadian Press (via CP24)",
-          "url": "https://www.cp24.com/news/canada/2026/11/22/all-signs-show-canada-cant-meet-its-paris-target-heres-why-ottawa-wont-admit-it/"
-        }
-      ],
-      "publishedAt": "2026-11-22T23:20:00+11:00",
-      "createdAt": "2026-11-24T06:55:00+11:00",
-      "reason": "Commentary"
-    },
-    {
       "id": "2026-11-24-lo-lowy-modi-ranking",
       "batch": "2026-11-24",
       "rank": 5,
@@ -7486,28 +7298,6 @@
       "reason": "Celebrity"
     },
     {
-      "id": "2026-11-23-lo-melbourne-cbd-stabbing-charges",
-      "batch": "2026-11-23-pm",
-      "rank": 2,
-      "category": "Other",
-      "title": "Two teenagers charged after fatal stabbing in Melbourne's CBD",
-      "summary": "Victoria Police charged a 17-year-old and an 18-year-old with affray after a 21-year-old man from Narre Warren was stabbed and later died in hospital following an altercation on La Trobe Street on Saturday night, the ABC reported. Five males were arrested, and three were released pending further inquiries.\n\nPolice also reported two other stabbings on Saturday, one near Elizabeth and Bourke streets in the CBD and one outside a restaurant in Broadmeadows, with arrests made in both cases, according to the ABC.",
-      "keyFacts": [
-        "21-year-old man died after La Trobe Street altercation",
-        "Two teenagers charged with affray",
-        "Arrests made over two other Saturday stabbings"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/teenagers-charged-fatal-stabbing-in-melbourne-cbd/107415250"
-        }
-      ],
-      "publishedAt": "2026-11-23T06:03:00+11:00",
-      "createdAt": "2026-11-23T18:10:00+11:00",
-      "reason": "Local crime"
-    },
-    {
       "id": "2026-11-23-lo-manchester-concert-evacuated",
       "batch": "2026-11-23-pm",
       "rank": 3,
@@ -7528,28 +7318,6 @@
       "publishedAt": "2026-11-23T17:00:00+11:00",
       "createdAt": "2026-11-23T18:10:00+11:00",
       "reason": "Entertainment"
-    },
-    {
-      "id": "2026-11-23-lo-vic-labor-bracing-defeat",
-      "batch": "2026-11-23-pm",
-      "rank": 4,
-      "category": "Politics",
-      "title": "ABC analysis says Victorian Labor is bracing for a heavy election loss",
-      "summary": "An ABC analysis by Patricia Karvelas says Victorian Labor insiders expect a result at Saturday's state election comparable to NSW Labor's 2011 defeat, when it lost 30 seats. It says polls point to a Liberal majority and that many insiders expect Labor to lose 30 to 35 seats.\n\nThe piece also says One Nation could win several seats and hold the balance of power in the upper house, and notes Prime Minister Anthony Albanese has kept away from the campaign. It is analysis and reports no new events.",
-      "keyFacts": [
-        "Victorian election is on Saturday",
-        "Analysis cites insiders expecting heavy losses",
-        "Piece is analysis, not new reporting"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/election-victorian-labor-election-defeat-albanese-stays-away/107414442"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:00:00+11:00",
-      "createdAt": "2026-11-23T18:10:00+11:00",
-      "reason": "Commentary"
     },
     {
       "id": "2026-11-23-lo-tingle-cop31-analysis",
@@ -7594,76 +7362,6 @@
       "publishedAt": "2026-11-23T14:30:00+11:00",
       "createdAt": "2026-11-23T18:10:00+11:00",
       "reason": "Commentary"
-    },
-    {
-      "id": "2026-11-23-lo-sahm-rule-recession",
-      "batch": "2026-11-23",
-      "rank": 1,
-      "category": "Economy",
-      "title": "Sahm rule creator says Australian recession is 'entirely possible'",
-      "summary": "US economist Claudia Sahm, who devised a recession indicator based on rising unemployment, told the ABC it was possible Australia could cross the threshold within six to 12 months. Unemployment rose to 4.9 per cent in October, the highest since 2021.\n\nThe ABC reported a 2020 Reserve Bank research note set an Australian threshold of 0.75 percentage points, and the current reading is 0.6. Economist Saul Eslake said the rule could trigger in December if unemployment kept rising at its recent pace. The RBA says it is not forecasting a recession, and chief economist Sarah Hunter told a hearing in October indicators did not suggest one was near.",
-      "keyFacts": [
-        "Unemployment rose to 4.9% in October",
-        "Current reading of 0.6 points is below the 0.75 threshold",
-        "RBA says it is not forecasting a recession"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/sahm-rule-recession-indicator-australia-november-2026/107408750"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:00:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Commentary"
-    },
-    {
-      "id": "2026-11-23-lo-vic-greens-liberal-preferences",
-      "batch": "2026-11-23",
-      "rank": 3,
-      "category": "Politics",
-      "title": "Liberal preferences could decide Greens contests in inner Melbourne, ABC analysis says",
-      "summary": "ABC elections analyst Casey Briggs wrote that Liberal how-to-vote cards could decide several inner-Melbourne contests between Labor and the Greens at Saturday's Victorian election. The Liberals have put Labor above the Greens in all Greens target seats except Brunswick and Footscray.\n\nThe Greens hold Brunswick, Melbourne and Richmond and hope to regain Prahran and win seats including Northcote, Pascoe Vale, Preston and Footscray. Briggs estimated the Liberal preference choice could move final margins by two to five points towards Labor. Most recent polls have the Greens at 14 to 15 per cent statewide.",
-      "keyFacts": [
-        "Liberals preference Labor over Greens in most target seats",
-        "Greens hold Brunswick, Melbourne and Richmond",
-        "Estimated 2–5 point shift towards Labor"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/victorian-election-analysis-liberal-labor-greens-preference/107413848"
-        }
-      ],
-      "publishedAt": "2026-11-23T05:12:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Commentary"
-    },
-    {
-      "id": "2026-11-23-lo-gulf-states-condemn-bahrain",
-      "batch": "2026-11-23",
-      "rank": 4,
-      "category": "World",
-      "title": "Saudi Arabia, Kuwait, Qatar and UAE condemn Iran's attack on Bahrain",
-      "summary": "Saudi Arabia, Kuwait and Qatar condemned Iran's Saturday attack on Bahrain, ABC News (US) reported, with Qatar calling it a violation of sovereignty and Saudi Arabia holding Iran responsible. CBS News reported the United Arab Emirates also condemned the attack.\n\nAccounts of casualties differed. ABC News (US) cited Bahrain as saying two people were injured and a fire broke out at a civilian industrial facility, while CBS said Bahrain had reported no injuries. Iran's Revolutionary Guards have said the strikes targeted US air defence sites in Bahrain.",
-      "keyFacts": [
-        "Four Gulf states condemn the attack",
-        "Reports differ on whether anyone was injured",
-        "IRGC says it targeted US air defence sites"
-      ],
-      "sources": [
-        {
-          "name": "ABC News (US)",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
-        }
-      ],
-      "publishedAt": "2026-11-22T23:34:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Restatement, nothing new"
     }
   ]
 }
