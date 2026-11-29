@@ -1,6 +1,219 @@
 {
-  "updatedAt": "2026-11-29T07:20:00+11:00",
+  "updatedAt": "2026-11-29T17:55:00+11:00",
   "articles": [
+    {
+      "id": "2026-11-29-spain-votes-snap-election",
+      "batch": "2026-11-29-pm",
+      "rank": 1,
+      "category": "World",
+      "title": "Spain votes in snap election as polls favour PP, which would need Vox to govern",
+      "summary": "Spaniards voted on Sunday in a snap general election called by Socialist Prime Minister Pedro Sánchez after parliament rejected his housing measures, Al Jazeera reported, citing Reuters and AP. Polling stations were due to close at 19:00 GMT, and a party needs 176 of the 350 seats for a majority.\n\nMost opinion polls have favoured the conservative People's Party, which would need the support of Vox to govern; the two already govern together in four regions. Sánchez has said his own data shows a left-wing majority is possible. Vox, which proposes tighter immigration controls, rejects being labelled far right.",
+      "keyFacts": [
+        "A majority requires 176 of 350 seats in the Congress",
+        "Polls were due to close at 19:00 GMT (6am AEDT Monday)",
+        "Spain has a shortfall of about 750,000 homes, Al Jazeera reported"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"
+        }
+      ],
+      "publishedAt": "2026-11-29T15:50:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-netanyahu-eisenkot-meet-conditions",
+      "batch": "2026-11-29-pm",
+      "rank": 2,
+      "category": "World",
+      "title": "Netanyahu and Eisenkot meet on unity government after reports of new rotation condition",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu and Gadi Eisenkot, who holds the mandate to form a government, were due to meet on Sunday for direct talks on a unity government, according to i24NEWS and the Times of Israel. The Times of Israel said the meeting would be held at military headquarters and begin with a security briefing.\n\nYnet reported that Netanyahu wants to remain prime minister for an unspecified period, to handle a possible security incident involving Iran, before Eisenkot takes the first turn under the rotation he offered on Saturday. Ynet said Eisenkot rejected that condition. Neither leader had publicly confirmed the reported condition, and no outcome had been reported.",
+      "keyFacts": [
+        "Netanyahu offered on Saturday to serve second in a rotation",
+        "Ynet reported Eisenkot rejected a condition that Netanyahu stay on first",
+        "Eisenkot's Yashar party says it has signed a coalition deal with Yisrael Beytenu"
+      ],
+      "sources": [
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-and-netanyahu-to-meet-sunday-morning-for-direct-negotiation-talks-on-unity-gov-t-live-blog"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+        }
+      ],
+      "publishedAt": "2026-11-29T15:21:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-one-nation-victoria-first-preferences",
+      "batch": "2026-11-29-pm",
+      "rank": 3,
+      "category": "Australia",
+      "title": "One Nation passes 20% of Victorian vote, ahead of Labor, but leader loses Pakenham",
+      "summary": "One Nation has received more than 20 per cent of first-preference votes in Saturday's Victorian election, ahead of Labor on 18.1 per cent, with about 60 per cent of votes counted, the ABC reported on Sunday. Its previous best result at a state election was 22.9 per cent in South Australia in March.\n\nState leader Warren Pickering is projected to lose Pakenham to Liberal Radmila Dyson, according to the ABC. ABC election analyst Casey Briggs said the party was likely to win two or three lower house seats from Labor. Pauline Hanson told supporters on election night that voters had delivered the result, AAP reported.",
+      "keyFacts": [
+        "One Nation had more than 20% of first preferences; Labor had 18.1%, the ABC said",
+        "Liberal Radmila Dyson is projected to win Pakenham",
+        "An academic told the ABC One Nation could win about eight upper house seats"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/one-nation-victoria-state-election-performance/107436414"
+        },
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/d-day-for-victorians-as-polls-point-to-fresh-start"
+        }
+      ],
+      "publishedAt": "2026-11-29T12:46:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-russia-ukraine-drones-odesa",
+      "batch": "2026-11-29-pm",
+      "rank": 4,
+      "category": "World",
+      "title": "Russia says it downed over 1,000 drones overnight; Russian attack kills woman in Odesa",
+      "summary": "Russia's defence ministry said on Sunday it shot down more than 1,000 Ukrainian drones overnight over more than a dozen regions, including Moscow, a day after reporting more than 1,200, Euronews reported. Moscow Mayor Sergei Sobyanin said 105 drones were destroyed on approach to the capital.\n\nUkraine's air force said it downed or neutralised 101 of 140 Russian drones launched from Saturday evening, with hits recorded at 27 locations, UA.NEWS reported. An elderly woman was killed and a residential building damaged in a Russian attack on Odesa, regional official Serhiy Lysak said, according to the Kyiv Independent. President Zelensky enacted a security council decision on protecting infrastructure during winter.",
+      "keyFacts": [
+        "Russia said it downed more than 1,000 drones; the claim could not be independently verified",
+        "Ukraine said 101 of 140 Russian drones were downed or neutralised",
+        "Odesa's military administration reported one death"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
+        },
+        {
+          "name": "UA.NEWS",
+          "url": "https://ua.news/en/war-vs-rf/ppo-vnochi-29-listopada-zbila-ta-podavila-101-zi-140-rosiiskikh-bezpilotnikiv"
+        }
+      ],
+      "publishedAt": "2026-11-29T17:36:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-iran-starlink-washington-post",
+      "batch": "2026-11-29-pm",
+      "rank": 5,
+      "category": "World",
+      "title": "Iran used Starlink in campaign against US forces, Washington Post reports",
+      "summary": "Iran used SpaceX's Starlink satellite internet service in attacks on US forces after the US and Israel struck Iran, The Washington Post reported, citing two unnamed people, according to AAP. The report said Elon Musk learned of the use in early March and that a classified report on it was provided to Defense Secretary Pete Hegseth.\n\nThe Post also reported that Musk was told the US military had flown one-way attack drones using SpaceX's Starshield network. The Pentagon told Reuters it was not aware of the report, AAP said. SpaceX did not immediately comment. Starlink is not licensed to operate in Iran.",
+      "keyFacts": [
+        "The report relies on two unnamed sources",
+        "The Pentagon said it was not aware of the report",
+        "Starlink is not licensed in Iran, AAP noted"
+      ],
+      "sources": [
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/iran-used-starlink-in-attacks-on-us-washington-post"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+        }
+      ],
+      "publishedAt": "2026-11-29T10:11:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-abc-asio-burgess-counterterrorism",
+      "batch": "2026-11-29-pm",
+      "rank": 6,
+      "category": "Australia",
+      "title": "ABC investigation says ASIO insiders warned shift away from counterterrorism risked lives",
+      "summary": "An ABC investigation published on Sunday reported that current and former national security officials warned that ASIO's move under director-general Mike Burgess to prioritise espionage, foreign interference and technology could cost lives. The ABC said it spoke to 23 people, including eight former ASIO officers, many anonymously, and that the agency's counterterrorism resources shrank after 2019.\n\nThe gunman in the Bondi attack on 14 December, which killed 16 people, had been investigated by ASIO in 2019. Burgess has told the royal commission into antisemitism that counterterrorism was not under-resourced, and ASIO denies its decisions made the attack more likely. The royal commission is due to report next month.",
+      "keyFacts": [
+        "ABC said it interviewed 23 national security figures, including eight ex-ASIO officers",
+        "ASIO denies its resourcing decisions made the Bondi attack more likely",
+        "The royal commission is due to report in December"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/asio-burgess-bondi-terror-insiders-tech-counterintelligence/107431296"
+        }
+      ],
+      "publishedAt": "2026-11-29T04:30:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-wa-bullsbrook-prison",
+      "batch": "2026-11-29-pm",
+      "rank": 7,
+      "category": "Australia",
+      "title": "WA to turn Bullsbrook quarantine centre into 500-bed minimum-security prison",
+      "summary": "The WA government will convert the Commonwealth-built Centre for National Resilience at Bullsbrook, about 40km north-east of Perth, into a minimum-security prison, the ABC reported on Sunday. The state will pay the Commonwealth $79.7 million to lease the 500-bed site for five years, with an option to buy it for $154.3 million.\n\nCorrective Services Minister Tony Buti said the site would be available from mid-next year at the latest, faster than a new build. The commissioner said no high-risk serious offenders would be held there. Opposition Leader Basil Zempilas and the prison officers' union criticised the plan; the union said renovations would be needed.",
+      "keyFacts": [
+        "Lease costs $79.7 million over five years",
+        "The site was used this year to quarantine hantavirus-affected cruise passengers",
+        "The government cited a June inspector's report on prison conditions"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/wa-bullsbrook-quarantine-facility-prison/107439780"
+        }
+      ],
+      "publishedAt": "2026-11-29T14:21:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-los-angeles-magnitude-5-quake",
+      "batch": "2026-11-29-pm",
+      "rank": 8,
+      "category": "Science & Tech",
+      "title": "Magnitude 5.0 quake off Manhattan Beach shakes Los Angeles; no major damage reported",
+      "summary": "An earthquake measured by the US Geological Survey at magnitude 5.0 struck about 6km off the coast of Manhattan Beach in Los Angeles County at 9.30am local time on Saturday, Fox Weather reported. It was followed by several smaller aftershocks. CBS News Los Angeles initially reported a preliminary magnitude of 4.7.\n\nLos Angeles Mayor Karen Bass said there were no reports of major damage, and the fire department moved into earthquake mode to assess impacts. No tsunami warning was issued. Flaring seen at the Chevron refinery in El Segundo was a controlled safety measure triggered by the quake, Fox Weather said.",
+      "keyFacts": [
+        "USGS put the depth at about 12km, Fox Weather said",
+        "No tsunami threat was issued",
+        "Early reports put the magnitude at 4.7 before it was given as 5.0"
+      ],
+      "sources": [
+        {
+          "name": "Fox Weather",
+          "url": "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger"
+        },
+        {
+          "name": "CBS News Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/"
+        }
+      ],
+      "publishedAt": "2026-11-29T04:30:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
+    {
+      "id": "2026-11-29-canary-islands-migrant-boat-deaths",
+      "batch": "2026-11-29-pm",
+      "rank": 9,
+      "category": "World",
+      "title": "Fourteen migrants found dead on boat rescued near Spain's Canary Islands",
+      "summary": "Fourteen people were found dead on a boat carrying about 100 migrants that was rescued near Spain's Canary Islands, Spanish news agency EFE reported on Friday, according to Reuters. Spain's maritime rescue service had earlier said eight to 10 bodies were on board and six people were airlifted to hospital in serious condition.\n\nThe boat was found 39 nautical miles south of El Hierro. Arrivals on the islands reached a record 2,100 people in a single day on Wednesday, most of them on El Hierro, Reuters said. Canary Islands leader Fernando Clavijo called for action from the Spanish government and the European Commission.",
+      "keyFacts": [
+        "The death toll of 14 was reported by EFE",
+        "A record 2,100 people arrived in one day on Wednesday",
+        "El Hierro has a population of about 11,400"
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868590"
+        }
+      ],
+      "publishedAt": "2026-11-28T10:00:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00"
+    },
     {
       "id": "2026-11-29-vic-coalition-wins-election",
       "batch": "2026-11-29",
@@ -5182,27 +5395,6 @@
       "createdAt": "2026-11-23T06:51:00+11:00"
     },
     {
-      "id": "2026-11-23-lebanon-aoun-independence-speech",
-      "batch": "2026-11-23",
-      "rank": 11,
-      "category": "World",
-      "title": "Lebanon's president demands Israeli withdrawal and criticises Iranian interference",
-      "summary": "Lebanese President Joseph Aoun said on Saturday that Lebanon faces Israeli occupation and interference from influential parties in Iran's government, in a speech on the eve of the country's independence anniversary, Al Jazeera reported. He demanded Israel withdraw from all Lebanese territory, stop attacks and return captives.\n\nAoun also told armed groups to hand over their weapons and pledged to bring all arms under state control. Al Jazeera said a June framework agreement between Lebanon and Israel has stalled, with Hezbollah refusing to disarm and Israel continuing strikes, including in Nabatieh, Bint Jbeil and Marjayoun districts on Saturday.",
-      "keyFacts": [
-        "Aoun demands Israeli withdrawal from all Lebanese territory",
-        "He accused parts of Iran's government of interference",
-        "June Lebanon-Israel framework deal has stalled"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference"
-        }
-      ],
-      "publishedAt": "2026-11-22T10:44:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
       "id": "2026-11-23-gas-reservation-senate-hearing",
       "batch": "2026-11-23",
       "rank": 12,
@@ -5268,134 +5460,153 @@
       ],
       "publishedAt": "2026-11-22T20:23:00+11:00",
       "createdAt": "2026-11-23T06:51:00+11:00"
-    },
-    {
-      "id": "2026-11-22-cop31-final-text-released",
-      "batch": "2026-11-22-pm",
-      "rank": 1,
-      "category": "Environment",
-      "title": "COP31 presidency releases final text for approval as talks run two days over time",
-      "summary": "Organisers of the COP31 climate talks in Antalya released what they called a final deal text early on Sunday, after negotiations ran past the Friday deadline, Reuters reported via RTÉ. COP31 president Murat Kurum told a late-night plenary he believed all parties could agree on the text, and said concerns over fossil fuels and adaptation finance had been addressed.\n\nThe ABC reported the text keeps a call to electrify the global economy but does not name fossil fuels. Delegations had until 0300 GMT to object, with an approval session set for Sunday morning in Antalya. The African Group of Negotiators said it was disappointed with several outcomes, according to MyJoyOnline. Any deal needs consensus.",
-      "keyFacts": [
-        "Final text released early Sunday after talks overran by two days",
-        "ABC reports the text does not name fossil fuels",
-        "Approval session set for Sunday morning, Antalya time"
-      ],
-      "sources": [
-        {
-          "name": "RTÉ (Reuters)",
-          "url": "https://www.rte.ie/news/world/2026/1122/1600166-cop31-turkey/"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/cop31-at-odds-over-fossil-fuels/107414330"
-        },
-        {
-          "name": "MyJoyOnline",
-          "url": "https://www.myjoyonline.com/cop-31-africa-expresses-profound-disappointment-with-outcomes-questions-presidencys-handling-of-negotiations/"
-        }
-      ],
-      "publishedAt": "2026-11-22T11:41:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00"
-    },
-    {
-      "id": "2026-11-22-iran-attack-bahrain-bases",
-      "batch": "2026-11-22-pm",
-      "rank": 2,
-      "category": "World",
-      "title": "Bahrain says Iranian attack caused fire at industrial site; Iran says it targeted US bases",
-      "summary": "Bahrain's Defence Force said its air defences intercepted a number of Iranian aerial attacks late on Saturday, Al Jazeera reported. The Interior Ministry said one attack caused a fire and material damage at a civilian industrial facility, with no injuries.\n\nIran's Revolutionary Guards said they targeted US positions at the al-Riffa and Awali bases and claimed to have destroyed two US Patriot radars, according to Al Jazeera. Bahrain and the US military did not confirm that claim, Euronews reported. Euronews also said maritime agency UKMTO reported two tankers struck by projectiles while leaving the Gulf. Iran's deputy foreign minister Kazem Gharibabadi called the US blockade of Iran an act of war.",
-      "keyFacts": [
-        "Bahrain says it intercepted several Iranian attacks late Saturday",
-        "Fire at a civilian industrial facility; no injuries reported",
-        "IRGC claim of destroyed Patriot radars not confirmed by Bahrain or US"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade"
-        }
-      ],
-      "publishedAt": "2026-11-22T08:31:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00"
-    },
-    {
-      "id": "2026-11-22-russian-ship-drones-finland",
-      "batch": "2026-11-22-pm",
-      "rank": 3,
-      "category": "World",
-      "title": "Russian cargo ship hit by drones in Gulf of Finland; Finland says Ukraine likely behind it",
-      "summary": "The Russian cargo ship Sparta II caught fire after being hit by drones in international waters west of Gogland island on Saturday, Finland's Defence Forces said, according to the ABC and Reuters via SBS. The ship, bound for Kaliningrad, later drifted into Finnish waters. Its 16 crew left in lifeboats and were taken aboard a Russian vessel.\n\nA Finnish armed forces spokesperson said Ukraine was likely responsible. Ukraine had not commented in the reports. The ABC said the ship is under US sanctions. Finland imposed temporary air and sea restrictions in the eastern Gulf of Finland, and Prime Minister Petteri Orpo said the war was spilling into neighbouring areas. Estonia sent a navy vessel to help.",
-      "keyFacts": [
-        "Sparta II hit by drones west of Gogland island",
-        "All 16 crew evacuated",
-        "Finland imposed temporary air and maritime restrictions"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/russian-cargo-ship-burns-in-baltic-sea-after-drone-strike/107413782"
-        },
-        {
-          "name": "SBS News (Reuters)",
-          "url": "https://www.sbs.com.au/news/article/russian-cargo-ship-struck-by-drone-off-the-coast-of-finland/ewmq17sol"
-        }
-      ],
-      "publishedAt": "2026-11-22T07:26:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00"
-    },
-    {
-      "id": "2026-11-22-mexico-chapo-isidro-eleven-dead",
-      "batch": "2026-11-22-pm",
-      "rank": 6,
-      "category": "World",
-      "title": "Eleven killed in violence during capture of Mexican cartel leader, officials say",
-      "summary": "Mexico's Defence Ministry said at least 11 people were killed in violence surrounding the capture of alleged cartel leader Fausto Isidro Meza Flores in Sinaloa, according to Al Jazeera and The Times of Israel. The ministry said the dead were seven gunmen and four soldiers. The capture was reported earlier; the death toll is new.\n\nMeza Flores, known as \"Chapo Isidro\", is on the FBI's ten most wanted list and faces charges in Mexico and the US. Mexican officials said US intelligence assisted the operation but gave few details, The Times of Israel reported.",
-      "keyFacts": [
-        "At least 11 killed, according to Mexico's Defence Ministry",
-        "Ministry says seven gunmen and four soldiers died",
-        "Meza Flores is on the FBI's ten most wanted list"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/eleven-killed-in-burst-of-violence-during-mexican-cartel-leaders-capture"
-        },
-        {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-november-22-2026"
-        }
-      ],
-      "publishedAt": "2026-11-22T09:00:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00"
-    },
-    {
-      "id": "2026-11-22-gaza-deaths-housing-ministry",
-      "batch": "2026-11-22-pm",
-      "rank": 7,
-      "category": "World",
-      "title": "Gaza authorities say nine killed in 48 hours as displaced residents protest",
-      "summary": "Gaza's Health Ministry said at least nine people were killed over 48 hours, taking the death toll since the October 2025 ceasefire to 1,661, Al Jazeera reported. Displaced residents near the so-called Yellow Line protested on Saturday as Israeli air strikes continued, according to Al Jazeera's correspondent.\n\nGaza's housing ministry said 350,000 families are homeless. A local mayor in central Gaza said more than 500 housing units in his area had been destroyed in under a month and described it as gradual displacement. Gaza's civil defence said it had recovered 129 bodies and remains. Israel's military has said previous strikes targeted militants; it was not quoted on these figures.",
-      "keyFacts": [
-        "Health Ministry: nine killed in 48 hours",
-        "Toll since October 2025 ceasefire put at 1,661",
-        "Housing ministry says 350,000 families are homeless"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/22/displaced-palestinians-protest-as-israeli-air-strikes-continue-in-gaza"
-        }
-      ],
-      "publishedAt": "2026-11-22T13:14:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00"
     }
   ],
   "leftOut": [
+    {
+      "id": "2026-11-29-lo-qld-road-deaths",
+      "batch": "2026-11-29-pm",
+      "rank": 1,
+      "category": "Australia",
+      "title": "Five killed on Queensland roads in less than 24 hours, including four teenagers",
+      "summary": "Five people died in crashes on Queensland roads in less than 24 hours, the ABC reported on Sunday. Four teenagers were killed at about 4am when their car left Murphys Creek Road at Postmans Ridge in the Lockyer Valley and hit an electrical substation, police said. A fifth occupant, an 18-year-old, was taken to Toowoomba Hospital in a critical condition.\n\nA 54-year-old woman died at Springfield Lakes when a truck trailer hit her car, and two men were critically injured in a crash near Malanda. Police Minister Dan Purdie said an investigation was under way. The state's road toll stands at 275 this year, the ABC said.",
+      "keyFacts": [
+        "The victims were aged 18 and 19, police said",
+        "All were from the Toowoomba area, AAP reported",
+        "Queensland's road toll is 275, the ABC said"
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/multiple-dead-in-qld-horror-crashes/107439554"
+        },
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/four-teens-killed-in-car-crash-one-fighting-for-life"
+        }
+      ],
+      "publishedAt": "2026-11-29T12:28:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "Human interest"
+    },
+    {
+      "id": "2026-11-29-lo-albo-next-federal-reaction",
+      "batch": "2026-11-29-pm",
+      "rank": 2,
+      "category": "Politics",
+      "title": "Federal MPs trade views on what Victorian Labor's defeat means for Albanese",
+      "summary": "Federal politicians on Sunday offered differing views on what Labor's loss in the Victorian election means for the Albanese government, AAP reported. Deputy Prime Minister Richard Marles said the result reflected state issues, while Labor MP Sam Rae called for serious self-reflection by the Victorian party.\n\nLiberal senator James Paterson said the Prime Minister was unpopular, especially in Victoria, and senator Jane Hume said voters had told her Albanese was next. AAP noted Albanese did not campaign alongside Ben Carroll. Labor's state primary vote was just over 18 per cent, AAP said, with the Greens and One Nation also gaining.",
+      "keyFacts": [
+        "Marles said the result was about state issues",
+        "Liberal senators linked the loss to the Prime Minister",
+        "Albanese did not campaign with Carroll, AAP said"
+      ],
+      "sources": [
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/albo-s-next-dire-threat-to-labor-with-state-drubbing"
+        }
+      ],
+      "publishedAt": "2026-11-29T10:11:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "Commentary"
+    },
+    {
+      "id": "2026-11-29-lo-iran-hormuz-navy-day",
+      "batch": "2026-11-29-pm",
+      "rank": 3,
+      "category": "World",
+      "title": "Iran's army chief says Strait of Hormuz will stay closed until Tehran's conditions are met",
+      "summary": "Iran's army commander, Major General Amir Hatami, said in a Navy Day message that the Strait of Hormuz would remain closed until Iran's conditions were met, according to Gulf News and ANI. He said the navy had exposed weaknesses of Iran's adversaries.\n\nForeign Minister Abbas Araghchi praised the navy, and Revolutionary Guard commander Ahmad Vahidi said forces were ready to respond to threats, Gulf News reported. The statements repeat positions Iranian officials have set out during the US naval blockade. There was no US response reported to the latest remarks.",
+      "keyFacts": [
+        "Hatami made the remarks in a Navy Day message",
+        "Iran claims control of waters from Hormuz to the northern Indian Ocean",
+        "The US is enforcing a naval blockade of Iranian ports"
+      ],
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+        },
+        {
+          "name": "ANI",
+          "url": "https://aninews.in/news/world/middle-east/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehrans-conditions-are-met20261129043923/"
+        }
+      ],
+      "publishedAt": "2026-11-29T10:15:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "Restatement, nothing new"
+    },
+    {
+      "id": "2026-11-29-lo-houthi-missile-riyadh",
+      "batch": "2026-11-29-pm",
+      "rank": 4,
+      "category": "World",
+      "title": "Saudi-led coalition says it intercepted Houthi ballistic missile aimed at Riyadh",
+      "summary": "The Saudi-led coalition said it intercepted a ballistic missile fired by Yemen's Houthis towards Riyadh, according to the Times of Israel and Gulf News. The claim was made on X by coalition spokesperson Turki al-Malki. There were no reports of damage or casualties.\n\nGulf News said the Houthis have targeted Saudi Arabia almost daily in recent weeks, and the coalition has reported several similar interceptions this month. Houthi-run media reported on Friday that Saudi air strikes had killed civilians in Taiz province, a claim already reported. There was no immediate Houthi comment on the latest launch.",
+      "keyFacts": [
+        "The interception claim came from coalition spokesperson Turki al-Malki",
+        "No damage or casualties were reported",
+        "Similar interceptions were reported on 15 and 21 November"
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+        }
+      ],
+      "publishedAt": "2026-11-29T11:45:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "No new development"
+    },
+    {
+      "id": "2026-11-29-lo-kim-jong-un-china-visit-reports",
+      "batch": "2026-11-29-pm",
+      "rank": 5,
+      "category": "World",
+      "title": "South Korea says it is watching for signs of a possible Kim Jong-un visit to China",
+      "summary": "South Korea's spy agency said it was closely monitoring developments related to a possible visit to China by North Korean leader Kim Jong-un, AFP reported. Broadcaster KBS, citing an unnamed diplomatic source, reported that Chinese President Xi Jinping told South Korean President Lee Jae-myung at their summit this month that Kim could visit.\n\nSeoul's presidential office said Xi did not raise what KBS described. KBS also reported, citing an unnamed government source, that an emergency order had been issued in the border city of Dandong, which Kim visited briefly last month. No visit has been announced by Beijing or Pyongyang.",
+      "keyFacts": [
+        "The reports rely on unnamed sources cited by KBS",
+        "Seoul's presidential office disputed the KBS account",
+        "Kim made an unannounced visit to Dandong last month"
+      ],
+      "sources": [
+        {
+          "name": "AFP (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592"
+        }
+      ],
+      "publishedAt": "2026-11-29T03:00:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "Not yet confirmed"
+    },
+    {
+      "id": "2026-11-29-lo-gdp-week-preview",
+      "batch": "2026-11-29-pm",
+      "rank": 6,
+      "category": "Economy",
+      "title": "Economists tip modest growth ahead of Wednesday's September-quarter national accounts",
+      "summary": "Economists expect Wednesday's September-quarter national accounts to show the Australian economy grew 0.4 per cent in the quarter and 2 per cent over the year, AAP reported. Monthly household spending figures are due on Monday and are forecast to fall 0.2 per cent.\n\nNAB's Jessie Cameron said data centre investment was import-heavy, limiting its contribution to growth, while Westpac's Pat Bustamante described business investment in data centres, renewables and AI as unprecedented and expected housing to weigh on activity through 2027. Unemployment is 4.9 per cent. The ASX 200 rose 0.8 per cent on Friday to 8,833.6 points.",
+      "keyFacts": [
+        "GDP figures are due on Wednesday",
+        "Household spending data is due on Monday",
+        "Unemployment is 4.9 per cent"
+      ],
+      "sources": [
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/economic-growth-tipped-in-data-but-dark-shadows-remain"
+        }
+      ],
+      "publishedAt": "2026-11-27T17:11:00+11:00",
+      "createdAt": "2026-11-29T17:55:00+11:00",
+      "reason": "Commentary"
+    },
     {
       "id": "2026-11-29-lo-kennedy-center-tarp",
       "batch": "2026-11-29",
@@ -7452,146 +7663,6 @@
       ],
       "publishedAt": "2026-11-22T23:34:00+11:00",
       "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Restatement, nothing new"
-    },
-    {
-      "id": "2026-11-23-lo-las-vegas-grand-prix",
-      "batch": "2026-11-23",
-      "rank": 5,
-      "category": "Sport",
-      "title": "Piastri finishes third behind Verstappen and Norris at Las Vegas Grand Prix",
-      "summary": "Max Verstappen won the Las Vegas Grand Prix from pole, his 75th Formula One win, the ABC reported. Australian Oscar Piastri finished third behind McLaren teammate Lando Norris after starting 17th because of a 10-place grid penalty for a new engine component.\n\nThe ABC reported the race had 35 lead changes. New world champion Kimi Antonelli finished fourth after an energy deployment problem late in the race. Charles Leclerc dropped to 10th after a 10-second penalty for a collision with Lewis Hamilton, who finished seventh.",
-      "keyFacts": [
-        "Verstappen wins from pole",
-        "Piastri third after starting 17th",
-        "Antonelli fourth after late technical problem"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/f1-live-las-vegas-grand-prix-oscar-piastri/106998746"
-        }
-      ],
-      "publishedAt": "2026-11-22T13:05:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Sport"
-    },
-    {
-      "id": "2026-11-23-lo-hmas-sydney-85th",
-      "batch": "2026-11-23",
-      "rank": 6,
-      "category": "Australia",
-      "title": "HMAS Sydney 85th anniversary events scaled back in Carnarvon",
-      "summary": "Commemorations in Carnarvon for the 85th anniversary of the loss of HMAS Sydney II were scaled back because the Shire of Carnarvon council has been dissolved, the Naval Association of Australia said, according to the ABC. The cruiser was sunk off the Western Australian coast in 1941 in a battle with the German raider Kormoran, with all 645 crew lost.\n\nThe association's state president, Ian Holthouse, proposed a military tourism trail linking Carnarvon and Geraldton. The shire's commissioner said the proposal had not been formally considered. About 100 people attended Carnarvon's evening service, where minister Hannah Beazley unveiled an upgraded memorial.",
-      "keyFacts": [
-        "All 645 crew lost when HMAS Sydney II sank in 1941",
-        "Events reduced because the local council was dissolved",
-        "Upgraded memorial unveiled in Carnarvon"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/sinking-of-hmas-sydney-85th-anniversary-commemorated-in-wa/107400176"
-        }
-      ],
-      "publishedAt": "2026-11-22T15:08:00+11:00",
-      "createdAt": "2026-11-23T06:51:00+11:00",
-      "reason": "Ceremonial event"
-    },
-    {
-      "id": "2026-11-22-lo-flinders-island-shootings",
-      "batch": "2026-11-22-pm",
-      "rank": 1,
-      "category": "Australia",
-      "title": "Police officer shot and man found dead in linked incidents on Flinders Island",
-      "summary": "A Tasmania Police officer was shot while on duty at Whitemark Police Station on Flinders Island at about 9.45pm on Saturday, police said, according to the ABC. Police said the officer was in a serious but stable condition, and Pulse Tasmania reported the officer was flown to Royal Hobart Hospital.\n\nPolice later found a man in his mid-20s dead in a nearby street with a gunshot wound and said they believe the incidents are linked, Pulse Tasmania reported. Police said the situation was contained. Premier Jeremy Rockliff said he had spoken with the police commissioner. A professional standards investigation is under way and police have asked for CCTV and dashcam footage.",
-      "keyFacts": [
-        "Officer shot at Whitemark Police Station about 9.45pm Saturday",
-        "Man in his mid-20s found dead nearby",
-        "Police believe the two shootings are linked"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/tasmania-police-officer-shot-flinders-island/107413692"
-        },
-        {
-          "name": "Pulse Tasmania",
-          "url": "https://pulsetasmania.com.au/news/police-officer-shot-on-flinders-island-as-offender-on-the-run/"
-        }
-      ],
-      "publishedAt": "2026-11-22T08:31:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00",
-      "reason": "Local crime"
-    },
-    {
-      "id": "2026-11-22-lo-melbourne-three-stabbings",
-      "batch": "2026-11-22-pm",
-      "rank": 2,
-      "category": "Australia",
-      "title": "Man dies and two injured in three separate stabbings across Melbourne",
-      "summary": "Victoria Police are investigating three separate stabbings in Melbourne on Saturday, the ABC reported. A 21-year-old man from Narre Warren died after an alleged stabbing on La Trobe Street in the CBD at about 8.40pm. Three people aged 17, 18 and 19 were arrested nearby and police are looking for a fourth man.\n\nEarlier, a 24-year-old was seriously injured in what police allege was an unprovoked attack in Bourke Street Mall, and police named a man they are seeking. Police said the two CBD incidents are not believed to be linked. A 33-year-old man was allegedly stabbed in Broadmeadows; police said the people involved are believed to know each other.",
-      "keyFacts": [
-        "21-year-old man died after La Trobe Street stabbing",
-        "Three teenagers arrested over the fatal stabbing",
-        "Police say the CBD incidents are not believed to be linked"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/melbourne-three-stabbings-one-fatal-victoria-police/107413738"
-        }
-      ],
-      "publishedAt": "2026-11-22T09:14:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00",
-      "reason": "Local crime"
-    },
-    {
-      "id": "2026-11-22-lo-fred-nile-dies",
-      "batch": "2026-11-22-pm",
-      "rank": 3,
-      "category": "Australia",
-      "title": "Former NSW upper house MP Fred Nile dies aged 92",
-      "summary": "Fred Nile, who served in the NSW Legislative Council for more than 40 years, has died aged 92, his family said in a statement on social media, according to the ABC. The family said he died on 21 November.\n\nNile led the Christian Democratic Party and lost his seat at the 2023 state election. He campaigned against abortion and same-sex marriage. Independent MP Alex Greenwich said the two disagreed often but worked together on some issues, the ABC reported. Former premiers Barry O'Farrell and Bob Carr also paid tribute.",
-      "keyFacts": [
-        "Fred Nile died on 21 November aged 92",
-        "Served more than 40 years in the NSW Legislative Council",
-        "Tributes from Alex Greenwich, Barry O'Farrell and Bob Carr"
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/mp-fred-nile-dead-at-92/107413968"
-        }
-      ],
-      "publishedAt": "2026-11-22T10:56:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00",
-      "reason": "Human interest"
-    },
-    {
-      "id": "2026-11-22-lo-trump-permanent-iran-deal",
-      "batch": "2026-11-22-pm",
-      "rank": 5,
-      "category": "World",
-      "title": "Trump says he wants a 'permanent' deal stopping Iran from getting nuclear weapons",
-      "summary": "US President Donald Trump told Fox News he intends to reach a permanent agreement that would prevent Iran from obtaining nuclear weapons, Euronews reported. He said the aim was a deal that a future president could not undo.\n\nIranian Foreign Minister Abbas Araghchi has said diplomacy can still end the war, but that Iran's conditions include keeping its highly enriched uranium in the country, SBS News reported. Both positions have been stated in earlier reports, and no new talks were announced.",
-      "keyFacts": [
-        "Trump said he wants a permanent deal on Iran's nuclear program",
-        "Araghchi says Iran still seeks diplomacy",
-        "No new negotiations announced"
-      ],
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade"
-        },
-        {
-          "name": "SBS News",
-          "url": "https://www.sbs.com.au/news/podcast-episode/russian-cargo-ship-hit-by-drones-midday-news-bulletin-22-november-2026/xjghvlo6t"
-        }
-      ],
-      "publishedAt": "2026-11-22T08:32:00+11:00",
-      "createdAt": "2026-11-22T17:45:00+11:00",
       "reason": "Restatement, nothing new"
     }
   ]
